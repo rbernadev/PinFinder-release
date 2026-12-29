@@ -10,102 +10,20 @@ App GPS offline per smartwatch **Amazfit** (Zepp OS 3.0+): salva fino a **8 posi
 
 ---
 
-<!-- install:start -->
-<div align="center">
+## Installazione (Zepp App Store)
 
-## Installazione tramite QR Code
+PinFinder si installa direttamente dal canale ufficiale **Zepp App Store**:
 
-**Scegli il QR del tuo orologio · v1.4.0**
+1. Apri l'app **Zepp** sul telefono e vai in **Profilo → il tuo smartwatch Amazfit**.
+2. Tocca **App Store** e cerca **PinFinder**.
+3. Tocca **Installa** per trasferire l'app sull'orologio.
 
-<table>
-<tr>
-<td align="center" valign="top">
-<strong>Amazfit Balance 3</strong><br><sub>Modello standard (480×480)</sub><br><br>
-<img src="install/qr_balance3.png" width="260" alt="QR code PinFinder per Amazfit Balance 3"><br>
-<a href="https://raw.githubusercontent.com/rbernadev/PinFinder-release/main/install/pinfinder_balance3.zpk"><code>pinfinder_balance3.zpk</code></a>
-</td>
-<td align="center" valign="top">
-<strong>Balance 2 · T-Rex 3</strong><br><sub>Anche Balance 3 Titanium e altri 480×480 recenti</sub><br><br>
-<img src="install/qr_480_zps.png" width="260" alt="QR code PinFinder per Balance 2 · T-Rex 3"><br>
-<a href="https://raw.githubusercontent.com/rbernadev/PinFinder-release/main/install/pinfinder_480_zps.zpk"><code>pinfinder_480_zps.zpk</code></a>
-</td>
-</tr>
-</table>
-
-</div>
-
-1. Apri l'app **Zepp** sul telefono, vai in **Profilo → Impostazioni → Informazioni** e tocca **7 volte** il logo Zepp per attivare la *Modalità sviluppatore*.
-2. Torna su **Profilo → il tuo orologio → Modalità sviluppatore → Scansiona**.
-3. Inquadra il QR del tuo modello (aperto su PC, tablet o un altro schermo) e conferma l'installazione.
-
-Hai un altro modello Amazfit con Zepp OS 3.0 o superiore? Apri la sezione corrispondente qui sotto:
-
-<details>
-<summary><strong>Amazfit Balance (1ª generazione) e T-Rex Ultra</strong> (480×480)</summary>
-
-<div align="center">
-
-<img src="install/qr_balance1.png" width="240" alt="QR code PinFinder per Amazfit Balance 1ª generazione e T-Rex Ultra">
-
-[Scarica `pinfinder_balance1.zpk`](https://raw.githubusercontent.com/rbernadev/PinFinder-release/main/install/pinfinder_balance1.zpk)
-
-</div>
-
-</details>
-
-<details>
-<summary><strong>Altri orologi rotondi 466×466 e 416×416</strong> (Active 2/3, GTR 4, Cheetah, Falcon, T-Rex 3 Pro 44 mm)</summary>
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center" valign="top">
-<strong>Active 2 (Round) · Active 3 · T-Rex 3 Pro 44 mm</strong><br><sub>Rotondi 466×466 recenti</sub><br><br>
-<img src="install/qr_466_zps.png" width="210" alt="QR code PinFinder per Active 2 (Round) · Active 3 · T-Rex 3 Pro 44 mm"><br>
-<a href="https://raw.githubusercontent.com/rbernadev/PinFinder-release/main/install/pinfinder_466_zps.zpk"><code>pinfinder_466_zps.zpk</code></a>
-</td>
-<td align="center" valign="top">
-<strong>GTR 4 · Cheetah / Pro · Falcon</strong><br><sub>Rotondi 466×466</sub><br><br>
-<img src="install/qr_466_nxp.png" width="210" alt="QR code PinFinder per GTR 4 · Cheetah / Pro · Falcon"><br>
-<a href="https://raw.githubusercontent.com/rbernadev/PinFinder-release/main/install/pinfinder_466_nxp.zpk"><code>pinfinder_466_nxp.zpk</code></a>
-</td>
-<td align="center" valign="top">
-<strong>Rotondi 416×416</strong><br><sub>Modelli compatti Zepp OS 3.0+</sub><br><br>
-<img src="install/qr_416_nxp.png" width="210" alt="QR code PinFinder per Rotondi 416×416"><br>
-<a href="https://raw.githubusercontent.com/rbernadev/PinFinder-release/main/install/pinfinder_416_nxp.zpk"><code>pinfinder_416_nxp.zpk</code></a>
-</td>
-</tr>
-</table>
-
-</div>
-
-</details>
-
-<details>
-<summary><strong>Orologi quadrati 390×450</strong> (Bip 6, Active 2 Square, GTS 4)</summary>
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center" valign="top">
-<strong>Amazfit Bip 6 · Active 2 (Square)</strong><br><sub>Quadrati 390×450 recenti</sub><br><br>
-<img src="install/qr_square_zps.png" width="230" alt="QR code PinFinder per Amazfit Bip 6 · Active 2 (Square)"><br>
-<a href="https://raw.githubusercontent.com/rbernadev/PinFinder-release/main/install/pinfinder_square_zps.zpk"><code>pinfinder_square_zps.zpk</code></a>
-</td>
-<td align="center" valign="top">
-<strong>Amazfit GTS 4</strong><br><sub>Quadrati 390×450</sub><br><br>
-<img src="install/qr_square_nxp.png" width="230" alt="QR code PinFinder per Amazfit GTS 4"><br>
-<a href="https://raw.githubusercontent.com/rbernadev/PinFinder-release/main/install/pinfinder_square_nxp.zpk"><code>pinfinder_square_nxp.zpk</code></a>
-</td>
-</tr>
-</table>
-
-</div>
-
-</details>
-<!-- install:end -->
+### Orologi compatibili (Zepp OS 3.0+)
+- **Rotondi `480×480`:** Amazfit Balance 3, Balance 2, Balance, T-Rex 3, T-Rex Ultra, Balance Ultra.
+- **Rotondi `466×466` e `416×416`:** Amazfit Active 2 (Round), Active 3, T-Rex 3 Pro (44 mm), GTR 4, Cheetah / Cheetah Pro, Falcon.
+- **Quadrati `390×450`:** Amazfit Bip 6, Active 2 (Square), GTS 4.
+- **Senza magnetometro:** supportati con passaggio automatico alla guida tramite direzione GPS.
+- *Non compatibile con modelli Zepp OS 1.0/2.0, Band o RTOS legacy.*
 
 ---
 
@@ -258,11 +176,8 @@ Il tuo modello non dispone di magnetometro oppure il sensore magnetico non ha ri
 **La sveglia parcheggio consuma batteria mentre l'app è chiusa?**
 No. L'app non resta aperta in background: imposta una normale sveglia di sistema sull'orologio e si riapre solo al momento dell'avviso.
 
-**L'app Zepp mostra un errore quando scansiono il QR di installazione:**
-Ogni famiglia di smartwatch Amazfit richiede il proprio file `.zpk`. Controlla che il QR scansionato corrisponda al tuo modello (aprendo una delle sezioni sotto i due QR principali in alto) e assicurati di avere almeno Zepp OS 3.0.
-
-**Attivare la Modalità sviluppatore nell'app Zepp comporta rischi?**
-No, è la funzione prevista da Zepp per installare mini app via QR fuori dallo store. Dopo l'installazione PinFinder compare nel menu app dell'orologio come qualsiasi altra app.
+**Serve internet o il Bluetooth collegato per mostrare il QR Code del pin?**
+No, l'orologio genera il QR Code da solo in locale. Solo il telefono con cui inquadri il QR usa internet per aprire la mappa di Google Maps.
 
 ---
 
@@ -274,4 +189,4 @@ No, è la funzione prevista da Zepp per installare mini app via QR fuori dallo s
 - Guida aptica in bussola, stima dei minuti residui sulla velocità reale e controllo completo con corona digitale e tasti fisici.
 - Indicatore di stabilità GPS con media automatica delle coordinate da fermo.
 
-Leggi lo storico completo in **[CHANGELOG.md](CHANGELOG.md)** oppure scarica i singoli pacchetti dalle **[Release](https://github.com/rbernadev/PinFinder-release/releases)**.
+Leggi lo storico completo in **[CHANGELOG.md](CHANGELOG.md)**.
