@@ -2,6 +2,16 @@
 
 Tutte le novità principali delle versioni rilasciate per smartwatch Amazfit (Zepp OS 3.0+).
 
+## v1.5.0 (30 dicembre 2026)
+- **Radar Tattico Multi-Pin 2D offline:** dalla Home apri il nuovo Radar per vedere tutti i tuoi pin salvati attorno a te su una mappa circolare AMOLED, fare zoom con la corona digitale o col tocco, selezionare qualsiasi punto e avviare subito la bussola in 1 tap.
+- **Scheda rapida dal quadrante (Shortcut Card):** aggiungi la scheda PinFinder tra le schede rapide dell'orologio per vedere subito il conto alla rovescia del parcheggio o il tuo pin preferito e lanciare **+ Salva** o **Radar** con un tocco (zero sensori attivi in background).
+- **Altimetro e dislivello barometrico:** sugli smartwatch dotati di barometro (es. Balance 3, Balance 2, T-Rex 3, GTR 4) PinFinder salva la quota del pin e mostra il dislivello in diretta in Bussola (`Alt +24m` / `Alt -12m`), utile per trekking e parcheggi multipiano.
+- **Prolunga sosta `+30m` dalla sveglia:** quando scatta l'avviso di scadenza parcheggio puoi prolungare subito la sosta di 30 minuti con un solo tap, riprogrammando automaticamente le sveglie.
+- **Nomi rapidi in 1 tap + ultimi nomi usati:** in *Salva* tocca il nome per scorrere subito i preset rapidi della categoria e i tuoi ultimi nomi scritti, oppure tocca la matita per aprire la tastiera completa.
+- **QR Code compatibile con più app mappe:** scegli al volo tra **Google Maps**, **Apple Maps** e **Geo URI (Offline)** (per OsmAnd / Organic Maps) toccando il formato sotto al QR, ruotando la corona o da *Opzioni*.
+- **Pin fissati in cima e ordinamento per distanza:** in *Dettaglio* puoi fissare i pin più importanti in cima alla lista (contrassegnati dalla stellina dorata) e in Home ordinare i pin tra *Recenti* e *Vicini* via GPS on-demand.
+- **Avviso GPS al chiuso:** se provi a salvare o navigare in casa senza segnale satellitare, dopo 15 secondi appare un promemoria discreto per spostarti all'aperto.
+
 ## v1.4.0 (30 dicembre 2026)
 - **Aggancio GPS più affidabile su Zepp OS 3/4+:** richiesta automatica del permesso posizione e sveglia sull'orologio, schermo tenuto attivo durante l'intera ricerca satelliti (anche abbassando il polso) e lettura coordinate compatibile con tutti i firmware Amazfit.
 - **Timer parcheggio e sveglia ad app chiusa:** quando salvi un pin nella categoria *Auto* puoi scegliere una durata tra 9 tagli rapidi (`15m`, `30m`, `45m`, `1h`, `1h30`, `2h`, `3h`, `4h`). L'orologio ti avvisa con una vibrazione a 5 minuti dalla scadenza e al termine della sosta anche se PinFinder è chiuso, con il tasto diretto per aprire la bussola verso l'auto.
