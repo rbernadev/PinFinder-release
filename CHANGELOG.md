@@ -2,7 +2,8 @@
 
 Tutte le novità principali delle versioni rilasciate per smartwatch Amazfit (Zepp OS 3.0+).
 
-## v1.4.0 (28 dicembre 2026)
+## v1.4.0 (30 dicembre 2026)
+- **Aggancio GPS più affidabile su Zepp OS 3/4+:** richiesta automatica del permesso posizione e sveglia sull'orologio, schermo tenuto attivo durante l'intera ricerca satelliti (anche abbassando il polso) e lettura coordinate compatibile con tutti i firmware Amazfit.
 - **Timer parcheggio e sveglia ad app chiusa:** quando salvi un pin nella categoria *Auto* puoi scegliere una durata tra 9 tagli rapidi (`15m`, `30m`, `45m`, `1h`, `1h30`, `2h`, `3h`, `4h`). L'orologio ti avvisa con una vibrazione a 5 minuti dalla scadenza e al termine della sosta anche se PinFinder è chiuso, con il tasto diretto per aprire la bussola verso l'auto.
 - **QR Code offline per Google Maps:** dal dettaglio di ogni pin puoi generare un QR Code direttamente sullo schermo dell'orologio e inquadrarlo con qualsiasi telefono per aprire la posizione sulla mappa, senza Bluetooth né internet sull'orologio.
 - **Guida aptica in bussola e stima tempo dinamica:** piccolo segnale di vibrazione sul polso appena punti dritto verso la meta (disattivabile dalle opzioni) e minuti residui calcolati sulla tua velocità reale di movimento.
