@@ -184,6 +184,7 @@ No, l'orologio genera il QR Code da solo in locale. Solo il telefono con cui inq
 ## Novità e storico versioni
 
 ### Ultime novità (v1.4.0)
+- Aggancio GPS più affidabile su Zepp OS 3/4+ con richiesta permessi automatica e schermo attivo durante la ricerca satelliti.
 - Timer parcheggio per pin *Auto* con 9 durate rapide e sveglia ad app chiusa a `-5 min` e a scadenza.
 - QR Code offline direttamente sull'orologio per aprire il pin su Google Maps dal telefono.
 - Guida aptica in bussola, stima dei minuti residui sulla velocità reale e controllo completo con corona digitale e tasti fisici.
